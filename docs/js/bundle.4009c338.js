@@ -1,0 +1,1 @@
+(()=>{"use strict";document.addEventListener("DOMContentLoaded",()=>{document.documentElement.setAttribute("data-theme","warm-light")})})();
