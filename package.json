@@ -1,0 +1,32 @@
+{
+  "name": "forkcraft-lab3-scss-7-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ForkCraft - Lab 3: SCSS 7-1 Architecture, Warm Theme & Gap Grid (Variant 10)",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "lint:js": "eslint src/scripts",
+    "lint:css": "stylelint \"src/scss/**/*.scss\"",
+    "lint": "npm run lint:js && npm run lint:css"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "copy-webpack-plugin": "^12.0.2",
+    "css-loader": "^7.1.2",
+    "ejs": "^3.1.10",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "html-webpack-plugin": "^5.6.3",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sass": "^1.83.4",
+    "sass-loader": "^16.0.4",
+    "style-loader": "^4.0.0",
+    "stylelint": "^16.14.1",
+    "stylelint-config-standard-scss": "^14.0.0",
+    "stylelint-order": "^6.0.4",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0"
+  }
+}
